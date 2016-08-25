@@ -1,16 +1,16 @@
-** Introduction **
+**Introduction**
 * [[What is Blocks?]]
 * [[Installation]]
 
-** Constructing inputs **
+**Constructing inputs**
 * [[Input overview]]
 * [[Using SegmentManager]]
 * [[Geodetic data files]]
 * [[Triangular elements]]
 
-** [[Running Blocks]] **
+**[[Running Blocks]]**
 
-** Analyzing results **
+**Analyzing results**
 * [[Results overview]]
 * [[Using ResultManager]]
 * [[Forward velocity predictions]]
