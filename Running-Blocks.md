@@ -12,4 +12,4 @@ If you wish to modify a model option without generating a new command file, you 
 ```
 Blocks('model.command', 'segFileName', '../segment/test2.segment')
 ```
-specifying the full or relative path to the alternative segment file. See the list of [command file fields](Input-overview#commandopts) for more information on valid parameter options. 
+specifying the full or relative path to the alternative segment file. See the list of [command file fields](Input-overview#command-file-options) for more information on valid parameter options. 
