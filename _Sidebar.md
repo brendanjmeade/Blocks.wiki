@@ -1,3 +1,4 @@
+**[[Blocks]]**
 **Introduction**
 * [[What is Blocks?]]
 * [[Installation]]
