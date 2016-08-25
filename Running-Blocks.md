@@ -1,5 +1,3 @@
-Running **Blocks**
-====
 To run **Blocks**, enter on the MATLAB command line:
 ```
 Blocks('model.command')
