@@ -1,6 +1,3 @@
-Installation
-====
-
 To get started:
 ---------------
 1. Clone **[Blocks](https://github.com/brendanjmeade/Blocks)** from Github.
