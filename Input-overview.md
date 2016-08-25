@@ -4,19 +4,19 @@ Each block model run requires a set of input files. Files can be named whatever 
 
 * ````model.command````
 
-  A command file listing other input filenames as well as options for how **Blocks** runs. When the command file is read using ````ReadCommand.m````, a command structure is generated in the MATLAB workspace, with fields defining the model run options (see [field definitions below](#commandopts)).
+A command file listing other input filenames as well as options for how **Blocks** runs. When the command file is read using ````ReadCommand.m````, a command structure is generated in the MATLAB workspace, with fields defining the model run options (see [field definitions below](#commandopts)).
 
 * ````model.segment````
 
-    A file containing information about the fault network geometry. When the segment file is read using ````ReadSegmentTri.m````, a segment structure is generated in the MATLAB workspace, with fields defining the fault network geometry (see [field definitions below](#segmentopts)).
+A file containing information about the fault network geometry. When the segment file is read using ````ReadSegmentTri.m````, a segment structure is generated in the MATLAB workspace, with fields defining the fault network geometry (see [field definitions below](#segmentopts)).
 
 * ````model.block````
 
-    A file containing information about the blocks bounded by the fault network. When the segment file is read using ````ReadBlock.m````, a block structure is generated in the MATLAB workspace, with fields defining the block parameters and options (see [field definitions below](#blockopts)).
+A file containing information about the blocks bounded by the fault network. When the segment file is read using ````ReadBlock.m````, a block structure is generated in the MATLAB workspace, with fields defining the block parameters and options (see [field definitions below](#blockopts)).
 
 * ````model.sta````
 
-    A file containing information about the GPS velocities to be used as constraints on the block model. When the segment file is read using ````ReadBlock.m````, a block structure is generated in the MATLAB workspace, with fields defining the block parameters and options (see [field definitions below](#blockopts)).
+A file containing information about the GPS velocities to be used as constraints on the block model. When the segment file is read using ````ReadBlock.m````, a block structure is generated in the MATLAB workspace, with fields defining the block parameters and options (see [field definitions below](#blockopts)).
 
 
 ### [Command file options](#commandopts)
