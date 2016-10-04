@@ -3,7 +3,7 @@ To get started:
 1. Clone **[Blocks](https://github.com/brendanjmeade/Blocks)** from Github.
 2. Run the following commands on the Matlab command prompt:
 ```matlab
-blockshome = '~/MATLAB/Blocks');
+blockshome = '~/MATLAB/Blocks';
 cd(blockshome) % Edit path to where you placed the Blocks directory
 cd BlocksUtilities
 blockspath(blockshome) % This function adds the Blocks subdirectories to your Matlab path
