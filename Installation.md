@@ -3,9 +3,10 @@ To get started:
 1. Clone **[Blocks](https://github.com/brendanjmeade/Blocks)** from Github.
 2. Run the following commands on the Matlab command prompt:
 ```matlab
-cd('~/MATLAB/Blocks') % Edit path to where you placed the Blocks directory
+blockshome = '~/MATLAB/Blocks');
+cd(blockshome) % Edit path to where you placed the Blocks directory
 cd BlocksUtilities
-blockspath % This function adds the Blocks subdirectories to your Matlab path
+blockspath(blockshome) % This function adds the Blocks subdirectories to your Matlab path
 ```
 
 3. You can create a new template model directory structure using:
