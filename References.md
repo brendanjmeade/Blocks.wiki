@@ -16,3 +16,4 @@ Others' codes used in **Blocks** are:
 
 * `boundedges.m` (by Per-Olof Persson, from the [DistMesh](http://persson.berkeley.edu/distmesh/) package)
 * `selectdata.m` (by John D'Errico, from the [Matlab File Exchange](https://www.mathworks.com/matlabcentral/fileexchange/13857-graphical-data-selection-tool))
+* `bluewhitered.m` (by Nathan Childress, from the [Matlab File Exchange](https://www.mathworks.com/matlabcentral/fileexchange/4058-bluewhitered))
